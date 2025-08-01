@@ -3,7 +3,7 @@
 <h3 align="center">I have other names, but online you only know me as Vulps 🦊</h3>
 
 - ☕ I am currently working with `PHP`
-- 📖 I am currently a Software Engineer for The Craneware Group, working with PHP and Symfony
+- 📖 I am currently a Software Engineer for a leading US Drug Administration Software Platform, working with PHP and Symfony
 - 😁 I find it enjoyable to collaborate on projects with others
 - 📧 You can contact me via Discord: vulps23
 
