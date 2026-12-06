@@ -5,12 +5,12 @@
 - ☕ I am currently working with `PHP`
 - 📖 I am currently a Software Engineer for a leading US Drug Administration Software Platform, working with PHP and Symfony
 - 😁 I find it enjoyable to collaborate on projects with others
-- 📧 You can contact me via Discord: vulps23
+- 📧 You can contact me via Discord: vulps22
 
 <div align="center">Comfortable Languages</div>
 <div align="center">
     
-[![My Skills](https://skillicons.dev/icons?i=php,java,swift,ts,html,css,js)](https://www.github.com/Vulps22)
+[![My Skills](https://skillicons.dev/icons?i=php,java,ts,html,css,js)](https://www.github.com/Vulps22)
 
 </div>
 
